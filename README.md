@@ -83,7 +83,7 @@
 
 ---
 
-### 🛒 Online Retail System &nbsp; `E-commerce`
+### Online Retail System &nbsp; `E-commerce`
 > End-to-end e-commerce platform with product listings, cart functionality, stock management, and order processing — professional UI with above-standard UX patterns.
 
 ![Python](https://img.shields.io/badge/Python-EAF3DE?style=flat-square)
@@ -97,7 +97,7 @@
 ```
 01  Building production Android apps with Kotlin + Jetpack components
 02  Exploring AI-assisted cybersecurity & penetration testing techniques
-03  BCom Computer & Information Science in Application Development — Emeris College Newlands
+03  Bachelor of computer and information science in application development — Emeris College Newlands
 ```
 
 ---

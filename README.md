@@ -52,7 +52,7 @@
 
 ## // featured projects
 
-### 💰 CashCompass &nbsp; `Android · Active`
+### CashCompass &nbsp; `Android · Active`
 > Personal finance app with expense tracking, savings goals, budget management and gamified planning. Built on MVVM architecture with Room/SQLite and MPAndroidChart visualisations.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-EEEDFE?style=flat-square&logoColor=3C3489)
@@ -63,7 +63,7 @@
 
 ---
 
-### 🚛 Global Logistics Management System &nbsp; `.NET · Full Stack`
+### Global Logistics Management System &nbsp; `.NET · Full Stack`
 > ASP.NET Core MVC platform covering client management, service reports, PDF upload/download, live exchange rate API with caching, and route calculation via the Strategy Pattern.
 
 ![C#](https://img.shields.io/badge/C%23-EDF7EE?style=flat-square)
@@ -74,7 +74,7 @@
 
 ---
 
-### 👥 CRM Development System &nbsp; `Web · Full Stack`
+### CRM Development System &nbsp; `Web · Full Stack`
 > Customer relationship platform with user authentication, data pipelines, and reporting dashboards built for scalable business operations.
 
 ![React](https://img.shields.io/badge/React-EEEDFE?style=flat-square)

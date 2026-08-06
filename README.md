@@ -2,7 +2,8 @@
 
 # Christopher Graham
 
-**Full Stack Developer · BCom Computer & Information Science in Application Development**
+**Full Stack Developer · BCom Computer & Information Science in Application Development · Systems and Application Developer at Inhouse Design Studio Cape Town
+**
 
 *Emeris College Newlands · Cape Town, ZA*
 
